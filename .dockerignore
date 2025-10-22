@@ -1,0 +1,33 @@
+# Archivos de build
+**/bin/
+**/obj/
+**/out/
+
+# Proyectos de prueba/console que no necesitas
+ConsoleTest/
+**/TestResults/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+
+# Node modules (si tienes frontend)
+node_modules/
+
+# Logs
+*.log
+logs/
+
+# Git
+.git/
+.gitignore
+
+# Docker
+.dockerignore
+Dockerfile*
+
+# Archivos temporales
+*.tmp
+*.temp

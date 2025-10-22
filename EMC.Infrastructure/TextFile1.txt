@@ -1,0 +1,22 @@
+﻿Add-Migration NombreDeLaMigracion
+Update-Database
+Drop-Database -Context DataContext
+
+Update-Database NombreDeLaMigracionAnterior  ojo migracion anterior
+  Esto revierte la base de datos a la migración especificada. Puedes usar Update-Database sin un nombre de migración para revertir todas las migraciones.
+
+
+  Update-Database -Migration 0 Este comando crea una base de datos en blanco sin aplicar ninguna migración.
+
+  Get-Migrations Este comando lista todas las migraciones disponibles en tu proyecto.
+
+  Remove-Migration -Context DataContext
+  Update-Database -Context EmcDbContext
+
+  Add-Migration NombreDeLaMigracion -Context EmcDbContext
+    Add-Migration First -Context EmcDbContext
+  
+            //    ,  // Descuento de 14 fijo
+            //    new ModifiersDto(TypeModifiersEnum.Descuento, new DiscountByPercentage(10)),  // Descuento de 10 fijo
+            //    new ModifiersDto(TypeModifiersEnum.Incremento, new SurchargeByAmount(5)),  // Incremento de 5 fijo
+            //    new ModifiersDto(TypeModifiersEnum.Incremento, new SurchargeByPercentage(3))  // Incremento del 3%
