@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Context\**" />
+    <Compile Remove="EventBus\**" />
+    <Compile Remove="ServiceMongo\**" />
+    <EmbeddedResource Remove="Context\**" />
+    <EmbeddedResource Remove="EventBus\**" />
+    <EmbeddedResource Remove="ServiceMongo\**" />
+    <None Remove="Context\**" />
+    <None Remove="EventBus\**" />
+    <None Remove="ServiceMongo\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EMC.Application\EMC.Application.csproj" />  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MailKit" Version="4.11.0" />
+  </ItemGroup>
+	<ItemGroup>
+		<Protobuf Include="..\..\EMCBuildingBlocks\EMC.BuildingBlocks\gRPC\Protos\address.proto" GrpcServices="Client" />
+	</ItemGroup>
+</Project>
